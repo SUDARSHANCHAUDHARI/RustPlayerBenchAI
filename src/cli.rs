@@ -18,8 +18,8 @@ pub enum Commands {
         /// Device identifier (e.g. scos, brightsign, pi4)
         #[arg(long, default_value = "local")]
         device: String,
-        /// Duration in seconds
-        #[arg(long, default_value = "10")]
+        /// Duration in seconds (max 86400)
+        #[arg(long, default_value = "10", value_parser = clap::value_parser!(u64).range(..=86_400))]
         duration: u64,
         /// Output as JSON
         #[arg(long)]
