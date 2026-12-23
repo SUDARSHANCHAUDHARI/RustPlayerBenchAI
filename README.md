@@ -182,7 +182,7 @@ tests/
 
 ## Release Status
 
-Current release: **`v1.1.1`**, published on [crates.io](https://crates.io/crates/playerbenchai).
+Releases: [GitHub](https://github.com/SUDARSHANCHAUDHARI/RustPlayerBenchAI/releases) and [crates.io](https://crates.io/crates/playerbenchai).
 
 Each release is verified with formatting, Clippy, tests, an optimized release build, and
 `cargo package` before publishing.
